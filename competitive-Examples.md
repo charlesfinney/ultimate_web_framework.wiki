@@ -1,4 +1,6 @@
 ## frameworks
 hugo
 ## personal websites
-https://sivers.org/now
+find a way to spreadsheet weight preferences  
+http://daveshea.com/  
+https://sivers.org/now  
