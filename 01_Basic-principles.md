@@ -1,5 +1,6 @@
 
-![language_icon](https://github.com/charlesfinney/ultimate_web_framework/blob/master/docs/images/language-icon-big.png){:height="36px" width="36px"}
+
+<img src="https://github.com/charlesfinney/ultimate_web_framework/blob/master/docs/images/language-icon-big.png" width="48" align="right">
 Go multilingual with Hugo
 Fredrik Jonsson – 5 April, 2018  Tags: hugo multilingual web development
 Language icon.
