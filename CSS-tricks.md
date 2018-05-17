@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="ultimate_web_framework/docs/images/solidity_churchill.png" width="200" alt="light bulb icon">
+  <img src="./ultimate_web_framework/docs/images/solidity_churchill.png" width="200" alt="Solidity">
 </p>
 
 # CSS tricks 
