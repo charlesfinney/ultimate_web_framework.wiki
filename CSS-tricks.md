@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ultimate_web_framework/docs/images/solidity_churchill.png" width="200" alt="Solidity">
+  <img src="https://github.com/charlesfinney/ultimate_web_framework/blob/master/docs/images/solidity_churchill.png" width="400" alt="Solidity">
 </p>
 
 # CSS tricks 
